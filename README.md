@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=35&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=150&lines=🌱+Aspiring+Data+Engineer+%7C+Tech+Learner;💡+Exploring+Big+Data+%26+Analytics;🔧+Python+%7C+SQL+%7C+Learning+Cloud+Tech;⚡+Passionate+About+Data+%26+Technology;🌟+Growing+Every+Day%2C+One+Project+at+a+Time" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=35&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=150&lines=💡+Exploring+Big+Data+%26+Analytics;🔧+Python+%7C+SQL+%7C+Learning+Cloud+Tech;⚡+Passionate+About+Data+%26+Technology" alt="Typing Animation" />
 </div>
 
 <p align="center">
