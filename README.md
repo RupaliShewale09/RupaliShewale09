@@ -4,17 +4,11 @@
 
 <div align="center">
   
-[![Matrix SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1500&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&width=1200&height=120&lines=++++SYSTEM+INITIALIZING...+++;+++DATA+PIPELINES+LOADING...+++;+++PYTHON+%7C+SQL+%7C+BIG+DATA+%7C+CLOUD+++;+++TRANSFORMING+DATA+INTO+INSIGHTS...+++;+++READY+TO+BUILD+THE+FUTURE...+++)](https://git.io/typing-svg)
+[![Matrix SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1500&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&width=1200&height=120&lines=PYTHON+%7C+SQL+%7C+BIG+DATA+%7C+CLOUD;TRANSFORMING+DATA+INTO+INSIGHTS...+++;+++READY+TO+BUILD+THE+FUTURE...+++)](https://git.io/typing-svg)
 
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-</div>
+
 
 <br>
 
