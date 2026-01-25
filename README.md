@@ -14,8 +14,8 @@
 ## 🚀 About Me
 
 - Passionate about **Data Engineering, Big Data & Cloud**
-- Skilled in **Python, SQL, Pandas, NumPy, Pandas, Matplotlib**
-- Learning: **PySpark, Hadoop, AWS**
+- Skilled in **Python, SQL, Pandas, NumPy, Pandas, Matplotlib, Hadoop**
+- Learning: **PySpark, AWS, GenAI**
 - Enjoy building **clean, automated data pipelines**
 - Currently: **Infosys Internship - The Python Stack**
 
@@ -47,6 +47,10 @@
 
 ---
 ## 📂 Projects
+
+### 🔹 Pykv – Python Key-Value Store
+Persistent key-value store in Python with append-only log and disk-based storage. Supports LRU caching, replication, and efficient data retrieval.                   
+🔗 **Repo:** [PyKV](https://github.com/RupaliShewale09/PyKV)
 
 ### 🔹 Driver Monitoring System  
 Real-time drowsiness, yawning and distraction detection using Python & OpenCV.  
