@@ -13,9 +13,9 @@
 
 ## 🚀 About Me
 
-- Passionate about **Data Engineering, Big Data & Cloud**
-- Skilled in **Python, SQL, Pandas, NumPy, Pandas, Matplotlib, Hadoop**
-- Learning: **PySpark, AWS, GenAI**
+- Passionate about **Data Science, Machine Learning, Big Data & Cloud**
+- Skilled in **Python, SQL, Pandas, Matplotlib, Plotly, Hadoop**
+- Learning: **Scikit-learn, PySpark, AWS, GenAI**
 - Enjoy building **clean, automated data pipelines**
 - Currently: **Infosys Internship - The Python Stack**
 
@@ -28,11 +28,12 @@
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### **Data**
+### **Data Analysis & ML**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-1F77B4?style=for-the-badge&logoColor=white)
 
 
 ### **Databases**
@@ -48,28 +49,23 @@
 ---
 ## 📂 Projects
 
-### 🔹 Pykv – Python Key-Value Store
-Persistent key-value store in Python with append-only log and disk-based storage. Supports LRU caching, replication, and efficient data retrieval.                   
+### 🔹 PyKV – Python Key-Value Store
+Persistent distributed key-value store in Python with LRU caching, replication, and crash recovery via Write-Ahead Logging (WAL).  
 🔗 **Repo:** [PyKV](https://github.com/RupaliShewale09/PyKV)
 
-### 🔹 Driver Monitoring System  
-Real-time drowsiness, yawning and distraction detection using Python & OpenCV.  
+### 🔹 SmartFinance – AI Personal Finance Platform
+AI-powered finance platform with FastAPI backend, Random Forest for expense categorization, QR-based wallet, and Gemini AI assistant for personalized recommendations.  
+🔗 **Repo:** [SmartFinance](https://github.com/RupaliShewale09/Smart_Finance_Management_System)
+
+### 🔹 Pronunciation Correction System – AI Speech Feedback
+AI pronunciation evaluation using Whisper ASR and Vosk + CMU Dictionary for phoneme-level feedback, integrated with Gemini AI tutor for grammar correction and progress tracking.  
+🔗 **Repo:** [Pronunciation Correction](https://github.com/RupaliShewale09/Pronunciation_correction_system)
+
+### 🔹 DriCare360 – Driver Monitoring System
+Real-time drowsiness, distraction, and yawning detection using Python, OpenCV, Dlib, and Streamlit with SQLite telemetry logging.  
 🔗 **Repo:** [Driver Monitoring System](https://github.com/RupaliShewale09/Driver-Monitoring-System)
 
-### 🔹 PAN Number Validation (SQL)  
-SQL-based PAN validation with pattern checks and data integrity rules.  
-🔗 **Repo:** [PAN Validation](https://github.com/RupaliShewale09/Pan-number-Validation-SQL)
-
-### 🔹 Medical Lab Test Reporting System  
-System for managing patient details, lab tests, and generating structured reports.  
-🔗 **Repo:** [Medical Lab Test Reporting](https://github.com/RupaliShewale09/Medical-Lab-Test-Reporting-System)
-
-### 🔹 Online Book Store  
-Python + FastAPI application with user, cart, order & admin modules.  
-🔗 **Repo:** [Online Book Store](https://github.com/RupaliShewale09/Infosys_internship/tree/main/online_book_store)
-
 ---
-
 ## ✨ Motto
 _"Turning raw data into meaningful stories."_
 
